@@ -1,5 +1,8 @@
 # Admin Blueprint (`React 19.2 + shadcn/ui`)
 
+[![CI](https://github.com/hanxuebing/react-admin/actions/workflows/ci.yml/badge.svg)](https://github.com/hanxuebing/react-admin/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 A lean, single-repo React admin **Blueprint Template** inspired by `vue-vben-admin`'s visual polish and ergonomics, built from scratch for both human developers (clone & trim/extend) and AI coding agents (Codex, Claude Code, Antigravity).
 
 ## Highlights
@@ -39,3 +42,13 @@ pnpm build      # Typecheck + production Vite build
 - [`GLOSSARY.md`](./GLOSSARY.md) — Canonical project terminology
 - [`docs/adr/`](./docs/adr/) — Architecture Decision Records
 - [`docs/specs/`](./docs/specs/) — Product & technical specifications
+
+## Git Workflow & Contributing
+
+- **Branching**: `main` is the default protected branch. Create short-lived branches for changes (`feat/<name>`, `fix/<name>`, `refactor/<name>`, `docs/<name>`, `chore/<name>`) and merge back via Pull Request using [`.github/pull_request_template.md`](./.github/pull_request_template.md).
+- **Atomic Commits**: Keep each commit focused on a single logical change following [Conventional Commits](https://www.conventionalcommits.org/) (`feat`, `fix`, `refactor`, `style`, `docs`, `test`, `build`, `ci`, `chore`, `perf`).
+- **CI Verification**: Every push and PR to `main` runs [`.github/workflows/ci.yml`](./.github/workflows/ci.yml) (`pnpm typecheck`, `pnpm lint`, `pnpm test`, and `pnpm build`). Make sure all four checks pass locally before opening a PR.
+
+## License
+
+Released under the [MIT License](./LICENSE).

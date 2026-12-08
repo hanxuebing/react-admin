@@ -62,9 +62,13 @@
 ```text
 .
 ├── .env.example                 # 环境变量模板（VITE_API_BASE_URL / VITE_USE_MOCK）
+├── .github/
+│   ├── workflows/ci.yml         # GitHub Actions CI（typecheck / lint / test / build）
+│   └── pull_request_template.md # 标准 PR 变更说明与验证清单模板
 ├── AGENTS.md                    # AI Agent 与团队协作开发契约（硬性规则、SOP、文档同步要求）
 ├── GLOSSARY.md                  # 规范领域术语表
-├── README.md                    # 项目英文简介与快速入口
+├── LICENSE                      # MIT 开源协议
+├── README.md                    # 项目英文简介、Git 工作流规范与快速入口
 ├── components.json              # shadcn/ui 配置
 ├── vite.config.ts               # Vite 与 Vitest 配置（含 @ -> ./src 路径别名，端口 5173）
 ├── docs/
